@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX LEGACY | Эксклюзивный дилер болидов Formula 1</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,700;1,700&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    
+    <div id="loader">
+        <div class="loader-grid-bg"></div>
+        <div class="speed-lines-wrap" id="speedLines">
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+            <div class="sl"></div>
+        </div>
+        <div class="loader-car-track">
+            <div class="loader-exhaust">
+                <div class="ex-particle"></div>
+                <div class="ex-particle"></div>
+                <div class="ex-particle"></div>
+                <div class="ex-particle"></div>
+            </div>
+            <div class="loader-car-wrap" id="loaderCar">
+                <div class="loader-photo-placeholder">
+                    <img src="loader-car.jpg" alt="APEX LEGACY F1"
+                         onerror="this.style.display='none';this.parentElement.querySelector('.loader-ph-fallback').style.display='flex'">
+                    <div class="loader-ph-fallback" style="display:none">
+                        <span class="loader-ph-icon">🏎</span>
+                        <span class="loader-ph-text">APEX LEGACY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="loader-brand-wrap" id="loaderBrand">
+            <div class="loader-logo-text">APEX<span>LEGACY</span></div>
+            <div class="loader-tagline">ИНИЦИАЛИЗАЦИЯ СИСТЕМЫ...</div>
+        </div>
+        <div class="loader-bar-wrap">
+            <div class="loader-bar" id="loaderBar"></div>
+        </div>
+    </div>
+
+    <header id="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo">APEX<span>LEGACY</span></a>
+            <nav class="desktop-nav">
+                <div class="nav-item">
+                    <a href="#teams">КОМАНДЫ <span class="nav-arrow">▾</span></a>
+                    <div class="mega-menu">
+                        <div class="menu-grid">
+                            <div class="menu-col">
+                                <h4>🇮🇹 Scuderia Ferrari</h4>
+                                <a href="#">SF-24 (2024)</a>
+                                <a href="#">F2004 (Шумахер)</a>
+                                <a href="#">История побед</a>
+                            </div>
+                            <div class="menu-col">
+                                <h4>🇦🇹 Red Bull Racing</h4>
+                                <a href="#">RB20 (2024)</a>
+                                <a href="#">RB19 (Чемпион)</a>
+                                <a href="#">Технологии</a>
+                            </div>
+                            <div class="menu-col">
+                                <h4>🇬🇧 McLaren F1</h4>
+                                <a href="#">MCL38 (2024)</a>
+                                <a href="#">MP4/4 (Сенна)</a>
+                                <a href="#">Наследие</a>
+                            </div>
+                            <div class="menu-col">
+                                <h4>🇩🇪 Mercedes-AMG</h4>
+                                <a href="#">W15 (2024)</a>
+                                <a href="#">W11 (Хэмилтон)</a>
+                                <a href="#">Инновации</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#inventory">КАТАЛОГ</a>
+                <a href="#tracks">ТРАССЫ</a>
+                <a href="#contact">КОНТАКТЫ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+998712000000" class="h-link">+998 71 200-00-00</a>
+                <button class="btn-join">СТАТЬ УЧАСТНИКОМ</button>
+            </div>
+            <button class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#teams">КОМАНДЫ</a>
+            <a href="#inventory">КАТАЛОГ</a>
+            <a href="#tracks">ТРАССЫ</a>
+            <a href="#contact">КОНТАКТЫ</a>
+        </nav>
+    </header>
+
+   
+    <section id="hero">
+        <div class="hero-video-box">
+            <video autoplay muted loop playsinline>
+                <source
+                    src="https://player.vimeo.com/external/370371480.sd.mp4?s=0732386927909c951152a41d990479b19e487108&profile_id=164"
+                    type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-scanlines"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-in" style="--d:0.2s"> СЕРТИФИЦИРОВАННЫЙ ДИЛЕР FIA FORMULA 1  СНГ </div>
+            <h1 class="hero-title animate-in" style="--d:0.4s">OWN THE<br><span>LEGACY</span></h1>
+            <p class="hero-sub animate-in" style="--d:0.6s">Ваш личный доступ к управлению<br>историей автоспорта.
+                Болиды F1 — в вашей коллекции.</p>
+            <div class="hero-btns animate-in" style="--d:0.8s">
+                <a href="#inventory" class="btn-fill">ПЕРЕЙТИ В КАТАЛОГ</a>
+                <a href="#tracks" class="btn-border">ТРАССЫ ГРАН-ПРИ</a>
+            </div>
+            <div class="hero-stats animate-in" style="--d:1.0s">
+                <div class="stat-item"><span class="stat-num" data-target="47">0</span><span class="stat-label">БОЛИДОВ
+                        ПРОДАНО</span></div>
+                <div class="stat-div"></div>
+                <div class="stat-item"><span class="stat-num" data-target="12">0</span><span
+                        class="stat-label">КОМАНД-ПАРТНЁРОВ</span></div>
+                <div class="stat-div"></div>
+                <div class="stat-item"><span class="stat-num">$2.1B</span><span class="stat-label">ОБЩАЯ
+                        СТОИМОСТЬ</span></div>
+            </div>
+        </div>
+        <a href="#teams" class="scroll-hint">ПРОКРУТИТЕ<div class="scroll-arrow"></div></a>
+    </section>
+
+
+    <div class="ticker-wrap">
+        <div class="ticker-track">
+            <div class="ticker-inner" id="ticker">
+                <span>FERRARI SF-24 — $15,000,000 USD</span><span class="dot">◆</span>
+                <span>RED BULL RB20 — $18,000,000 USD</span><span class="dot">◆</span>
+                <span>McLAREN MCL38 — $14,000,000 USD</span><span class="dot">◆</span>
+                <span>MERCEDES W15 — $16,500,000 USD</span><span class="dot">◆</span>
+                <span>FERRARI F2004 — $45,000,000 USD</span><span class="dot">◆</span>
+                <span>McLAREN MP4/4 — $80,000,000 USD</span><span class="dot">◆</span>
+                <span>FERRARI SF-24 — $15,000,000 USD</span><span class="dot">◆</span>
+                <span>RED BULL RB20 — $18,000,000 USD</span><span class="dot">◆</span>
+                <span>McLAREN MCL38 — $14,000,000 USD</span><span class="dot">◆</span>
+                <span>MERCEDES W15 — $16,500,000 USD</span><span class="dot">◆</span>
+                <span>FERRARI F2004 — $45,000,000 USD</span><span class="dot">◆</span>
+                <span>McLAREN MP4/4 — $80,000,000 USD</span><span class="dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+
+    <section id="teams" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">КОНСТРУКТОРЫ</span>
+                <h2 class="section-title">ЛЕГЕНДАРНЫЕ <em>КОМАНДЫ</em></h2>
+                <p class="section-desc">Четыре величайших конструктора в истории Формулы 1. Каждый болид — шедевр
+                    инженерной мысли.</p>
+            </div>
+            <div class="teams-grid">
+                <div class="team-card reveal">
+                    <div class="team-img-box">
+                        <img src="Scuderia Ferrari.jpg"
+                            alt="Ferrari">
+                        <div class="team-color-bar" style="background:#DC0000"></div>
+                        <div class="team-overlay-text">SCUDERIA FERRARI</div>
+                    </div>
+                    <div class="team-info">
+                        <span class="label">🇮🇹 Маранелло, Италия • Осн. 1929</span>
+                        <h3>Scuderia Ferrari</h3>
+                        <p>Самая титулованная команда в истории. Пилоты: Шарль Леклер, Карлос Сайнс. Красный цвет —
+                            символ скорости.</p>
+                        <div class="team-stats-row">
+                            <div class="ts"><span>16</span>КК</div>
+                            <div class="ts"><span>15</span>ЧП</div>
+                            <div class="ts"><span>243</span>ПОБЕДЫ</div>
+                        </div>
+                        <div class="price-box">SF-24 — ОТ $15,000,000</div>
+                        <a href="#inventory" class="team-link">СМОТРЕТЬ В КАТАЛОГЕ →</a>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-img-box">
+                        <img src="Red Bull Racing.jpg"
+                            alt="Red Bull">
+                        <div class="team-color-bar" style="background:#0600EF"></div>
+                        <div class="team-overlay-text">RED BULL RACING</div>
+                    </div>
+                    <div class="team-info">
+                        <span class="label">🇦🇹 Милтон-Кинс, UK • Осн. 2005</span>
+                        <h3>Red Bull Racing</h3>
+                        <p>Макс Ферстаппен — 4-кратный чемпион мира. Технологии RB20 устанавливают новые стандарты в
+                            аэродинамике.</p>
+                        <div class="team-stats-row">
+                            <div class="ts"><span>6</span>КК</div>
+                            <div class="ts"><span>7</span>ЧП</div>
+                            <div class="ts"><span>120</span>ПОБЕД</div>
+                        </div>
+                        <div class="price-box">RB20 — ОТ $18,000,000</div>
+                        <a href="#inventory" class="team-link">СМОТРЕТЬ В КАТАЛОГЕ →</a>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-img-box">
+                        <img src="McLAREN F1 TEAM.webp"
+                            alt="McLaren">
+                        <div class="team-color-bar" style="background:#FF8000"></div>
+                        <div class="team-overlay-text">McLAREN F1 TEAM</div>
+                    </div>
+                    <div class="team-info">
+                        <span class="label">🇬🇧 Уокинг, Великобритания • Осн. 1963</span>
+                        <h3>McLaren F1 Team</h3>
+                        <p>Дом Айртона Сенны и Алена Проста. MCL38 — один из самых конкурентоспособных болидов 2024
+                            года.</p>
+                        <div class="team-stats-row">
+                            <div class="ts"><span>8</span>КК</div>
+                            <div class="ts"><span>12</span>ЧП</div>
+                            <div class="ts"><span>183</span>ПОБЕДЫ</div>
+                        </div>
+                        <div class="price-box">MCL38 — ОТ $14,000,000</div>
+                        <a href="#inventory" class="team-link">СМОТРЕТЬ В КАТАЛОГЕ →</a>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-img-box">
+                        <img src="Mercedes-AMG Petronas.webp"
+                            alt="Mercedes">
+                        <div class="team-color-bar" style="background:#00D2BE"></div>
+                        <div class="team-overlay-text">MERCEDES-AMG F1</div>
+                    </div>
+                    <div class="team-info">
+                        <span class="label">🇩🇪 Брэкли, Великобритания • Осн. 1954</span>
+                        <h3>Mercedes-AMG Petronas</h3>
+                        <p>8 Кубков конструкторов подряд (2014–2021). Льюис Хэмилтон — 7-кратный чемпион мира. Династия
+                            серебра.</p>
+                        <div class="team-stats-row">
+                            <div class="ts"><span>8</span>КК</div>
+                            <div class="ts"><span>9</span>ЧП</div>
+                            <div class="ts"><span>125</span>ПОБЕД</div>
+                        </div>
+                        <div class="price-box">W15 — ОТ $16,500,000</div>
+                        <a href="#inventory" class="team-link">СМОТРЕТЬ В КАТАЛОГЕ →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="inventory" class="section-padding dark-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ЭКСКЛЮЗИВНЫЙ ИНВЕНТАРЬ</span>
+                <h2 class="section-title">КАТАЛОГ <em>БОЛИДОВ</em></h2>
+                <p class="section-desc">Каждый автомобиль сертифицирован FIA. Полная документация и история выступлений
+                    прилагается.</p>
+            </div>
+            <div class="catalog-filters">
+                <button class="filter-btn active" data-filter="all">ВСЕ</button>
+                <button class="filter-btn" data-filter="modern">СОВРЕМЕННЫЕ</button>
+                <button class="filter-btn" data-filter="classic">КЛАССИКА</button>
+                <button class="filter-btn" data-filter="showcase">ШОУ-КАРЫ</button>
+            </div>
+            <div class="catalog-grid" id="catalogGrid"></div>
+        </div>
+    </section>
+
+
+    <section id="tracks" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ЛЕГЕНДАРНЫЕ АРЕНЫ</span>
+                <h2 class="section-title">ТРАССЫ <em>ГРАН-ПРИ</em></h2>
+                <p class="section-desc">От улиц Монако до джунглей Интерлагоса — арены, где рождаются легенды
+                    автоспорта.</p>
+            </div>
+            <div class="tracks-wrap" id="tracksWrap"></div>
+        </div>
+    </section>
+
+  
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-wrap">
+                <div class="contact-info">
+                    <span class="section-tag">ЧАСТНЫЙ ЗАПРОС</span>
+                    <h2 class="section-title">СВЯЗАТЬСЯ<br><em>С НАМИ</em></h2>
+                    <p>Каждая сделка проходит строго конфиденциально. Наши брокеры свяжутся с вами в течение 24 часов.
+                    </p>
+                    <div class="contact-items">
+                        <div class="ci"><span>📞 ТЕЛЕФОН</span><strong>+998 71 200-00-00</strong></div>
+                        <div class="ci"><span>✉️ EMAIL</span><strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4434362d32253021042534213c28212325273d6a272b29">[email&#160;protected]</a></strong></div>
+                        <div class="ci"><span>📍 ОФИС</span><strong>Ташкент, Узбекистан (СНГ)</strong></div>
+                        <div class="ci"><span>🕐 РЕЖИМ</span><strong>Пн–Пт: 09:00–20:00 UTC+5</strong></div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>ИМЯ *</label>
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <label>ТЕЛЕФОН / WHATSAPP *</label>
+                            <input type="tel" placeholder="+998 ..." required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>ИНТЕРЕСУЮЩИЙ БОЛИД</label>
+                        <select id="contactCar">
+                            <option>Ferrari SF-24 (2024) — $15,000,000</option>
+                            <option>Red Bull RB20 (2024) — $18,000,000</option>
+                            <option>McLaren MCL38 (2024) — $14,000,000</option>
+                            <option>Mercedes W15 (2024) — $16,500,000</option>
+                            <option>Ferrari F2004 — $45,000,000</option>
+                            <option>McLaren MP4/4 (Сенна) — $80,000,000</option>
+                            <option>Другой болид (уточнить)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>СООБЩЕНИЕ</label>
+                        <textarea placeholder="Опишите ваш запрос..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-fill" style="width:100%">ОТПРАВИТЬ ЗАПРОС</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="f-top">
+                <div class="f-brand">
+                    <a href="#" class="logo footer-logo">APEX<span>LEGACY</span></a>
+                    <p>Единственный в СНГ сертифицированный<br>брокер по продаже болидов FIA Formula 1.</p>
+                    <div class="f-social">
+                        <a href="#" target="_blank">INSTAGRAM</a>
+                        <a href="#" target="_blank">YOUTUBE</a>
+                        <a href="#" target="_blank">LINKEDIN</a>
+                        <a href="#" target="_blank">TELEGRAM</a>
+                    </div>
+                </div>
+                <div class="f-nav">
+                    <div class="f-col">
+                        <h5>ИНВЕНТАРЬ</h5>
+                        <a href="#">Новые поступления</a>
+                        <a href="#">Классика V10</a>
+                        <a href="#">Шоу-кары</a>
+                        <a href="#">Болиды под заказ</a>
+                    </div>
+                    <div class="f-col">
+                        <h5>СЕРВИС</h5>
+                        <a href="#">Доставка и логистика</a>
+                        <a href="#">Тех. обслуживание</a>
+                        <a href="#">Трек-дни</a>
+                        <a href="#">Страхование</a>
+                    </div>
+                    <div class="f-col">
+                        <h5>КОМПАНИЯ</h5>
+                        <a href="#">О нас</a>
+                        <a href="#">Карьера</a>
+                        <a href="#" id="pay-trigger">РЕКВИЗИТЫ</a>
+                        <a href="#" id="admin-trigger">🔐 АДМИН ПАНЕЛЬ</a>
+                    </div>
+                </div>
+            </div>
+            <div class="f-bottom">
+                <p>© 2026 APEX LEGACY LLC. ВСЕ ЦЕНЫ УКАЗАНЫ В ДОЛЛАРАХ США (USD $). НДС НЕ ВКЛЮЧЁН.</p>
+                <div class="f-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+
+    <div id="modal-admin-login" class="modal-overlay">
+        <div class="modal-box modal-sm">
+            <button class="modal-close" data-close="modal-admin-login">✕</button>
+            <div class="modal-head-logo">APEX<span>LEGACY</span></div>
+            <h3 class="modal-title">ВХОД В СИСТЕМУ</h3>
+            <p class="modal-sub">Административная панель</p>
+            <div class="admin-login-form">
+                <div class="form-group">
+                    <label>ЛОГИН</label>
+                    <input type="text" id="adminLogin" placeholder="admin" autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label>ПАРОЛЬ</label>
+                    <input type="password" id="adminPass" placeholder="••••••" autocomplete="current-password">
+                </div>
+                <div class="form-error" id="adminError" style="display:none">❌ Неверный логин или пароль</div>
+                <button class="btn-fill" style="width:100%;margin-top:24px" id="adminSubmitBtn">ВОЙТИ В СИСТЕМУ</button>
+            </div>
+        </div>
+    </div>
+
+   
+    <div id="modal-admin-dash" class="modal-overlay modal-full-overlay">
+        <div class="modal-box modal-dash-box">
+            <div class="dash-topbar">
+                <div class="dash-brand">APEX<span>LEGACY</span> <span class="dash-badge">ADMIN</span></div>
+                <div class="dash-tabs" id="dashTabs">
+                    <button class="dash-tab active" data-tab="tab-catalog">📋 КАТАЛОГ</button>
+                    <button class="dash-tab" data-tab="tab-payment">💳 РЕКВИЗИТЫ</button>
+                    <button class="dash-tab" data-tab="tab-stats">📊 СТАТИСТИКА</button>
+                </div>
+                <button class="modal-close dash-close-btn" data-close="modal-admin-dash">✕ ВЫЙТИ</button>
+            </div>
+
+           
+            <div class="dash-panel active" id="tab-catalog">
+                <div class="dash-panel-top">
+                    <h4>УПРАВЛЕНИЕ КАТАЛОГОМ БОЛИДОВ</h4>
+                    <button class="btn-fill btn-sm" id="addCarBtn">+ ДОБАВИТЬ БОЛИД</button>
+                </div>
+                <div class="admin-cars-grid" id="adminCarsList"></div>
+
+ 
+                <div class="car-edit-form" id="carEditForm" style="display:none">
+                    <h4 id="carFormTitle">НОВЫЙ БОЛИД</h4>
+                    <div class="car-form-grid">
+                        <div class="form-group"><label>НАЗВАНИЕ БОЛИДА *</label><input type="text" id="cf-name"
+                                placeholder="Ferrari SF-24"></div>
+                        <div class="form-group"><label>ГОД ВЫПУСКА *</label><input type="number" id="cf-year"
+                                placeholder="2024"></div>
+                        <div class="form-group"><label>КОМАНДА *</label><input type="text" id="cf-team"
+                                placeholder="Scuderia Ferrari"></div>
+                        <div class="form-group"><label>ПИЛОТ</label><input type="text" id="cf-driver"
+                                placeholder="Шарль Леклер"></div>
+                        <div class="form-group"><label>ЦЕНА (USD $) *</label><input type="number" id="cf-price"
+                                placeholder="15000000"></div>
+                        <div class="form-group"><label>КАТЕГОРИЯ</label>
+                            <select id="cf-cat">
+                                <option value="modern">Современные (2020+)</option>
+                                <option value="classic">Классика</option>
+                                <option value="showcase">Шоу-кар</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>ФОТОГРАФИЯ БОЛИДА</label>
+                            <div class="img-upload-wrap">
+                                <input type="url" id="cf-img" placeholder="https://... или загрузите файл ниже">
+                                <label class="img-file-label" for="cf-img-file">📁 ЗАГРУЗИТЬ ФОТО С КОМПЬЮТЕРА</label>
+                                <input type="file" id="cf-img-file" accept="image/*" style="display:none">
+                                <div id="cf-img-preview" class="img-preview-box" style="display:none">
+                                    <img id="cf-img-preview-img" src="" alt="Предпросмотр">
+                                    <button type="button" onclick="clearImgPreview()">✕ Убрать</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group full-width"><label>YouTube VIDEO ID (только ID, напр:
+                                abc123xyz)</label><input type="text" id="cf-video" placeholder="dQw4w9WgXcQ"></div>
+                        <div class="form-group full-width"><label>ОПИСАНИЕ</label><textarea id="cf-desc"
+                                placeholder="Полное описание болида..."></textarea></div>
+                        <div class="form-group full-width"><label>ХАРАКТЕРИСТИКИ (через запятую)</label><input
+                                type="text" id="cf-specs" placeholder="1000+ л.с., 340 км/ч, V6 гибрид, Вес 798 кг">
+                        </div>
+                    </div>
+                    <div class="car-form-btns">
+                        <button class="btn-fill" id="saveCarBtn">✓ СОХРАНИТЬ</button>
+                        <button class="btn-border" id="cancelCarBtn">ОТМЕНА</button>
+                    </div>
+                </div>
+            </div>
+
+      
+            <div class="dash-panel" id="tab-payment">
+                <div class="dash-panel-top">
+                    <h4>РЕКВИЗИТЫ ДЛЯ ОПЛАТЫ</h4>
+                    <button class="btn-fill btn-sm" id="savePayBtn">✓ СОХРАНИТЬ</button>
+                </div>
+                <div class="payment-edit-grid">
+                    <div class="form-group"><label>НАЗВАНИЕ БАНКА</label><input type="text" id="p-bank"
+                            placeholder="CHASE LUXURY BANK"></div>
+                    <div class="form-group"><label>SWIFT / BIC КОД</label><input type="text" id="p-swift"
+                            placeholder="APEXGLOBAL44"></div>
+                    <div class="form-group"><label>IBAN / НОМЕР СЧЁТА</label><input type="text" id="p-iban"
+                            placeholder="US77 9000 1234 5678 9000"></div>
+                    <div class="form-group"><label>ПОЛУЧАТЕЛЬ</label><input type="text" id="p-receiver"
+                            placeholder="APEX LEGACY LLC"></div>
+                    <div class="form-group"><label>ВАЛЮТА РАСЧЁТОВ</label>
+                        <select id="p-currency">
+                            <option value="USD">USD — Доллар США ($)</option>
+                            <option value="EUR">EUR — Евро (€)</option>
+                            <option value="GBP">GBP — Фунт стерлингов (£)</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label>АДРЕС БАНКА</label><input type="text" id="p-addr"
+                            placeholder="270 Park Ave, New York, NY 10017"></div>
+                    <div class="form-group full-width"><label>НАЗНАЧЕНИЕ ПЛАТЕЖА</label><textarea id="p-notes"
+                            placeholder="Оплата за болид Formula 1 согласно договору..."></textarea></div>
+                </div>
+                <div class="payment-preview-block">
+                    <h5>ПРЕДПРОСМОТР</h5>
+                    <div class="bank-grid" id="paymentPreview"></div>
+                </div>
+            </div>
+
+           
+            <div class="dash-panel" id="tab-stats">
+                <div class="stats-dashboard" id="statsDashboard"></div>
+            </div>
+        </div>
+    </div>
+
+ 
+    <div id="modal-payment" class="modal-overlay">
+        <div class="modal-box">
+            <button class="modal-close" data-close="modal-payment">✕</button>
+            <div class="modal-head-logo">APEX<span>LEGACY</span></div>
+            <h3 class="modal-title">РЕКВИЗИТЫ ДЛЯ ОПЛАТЫ</h3>
+            <p class="modal-sub">Конфиденциальная информация для клиентов APEX LEGACY</p>
+            <div class="bank-grid" id="publicPaymentGrid"></div>
+            <div class="payment-note">⚠️ Все платежи принимаются исключительно в USD ($). Другие валюты не принимаются.
+            </div>
+        </div>
+    </div>
+
+   
+    <div id="modal-car" class="modal-overlay">
+        <div class="modal-box modal-car-box">
+            <button class="modal-close" data-close="modal-car">✕</button>
+            <div id="carModalContent"></div>
+        </div>
+    </div>
+
+    
+    <div id="modal-track" class="modal-overlay">
+        <div class="modal-box modal-track-box">
+            <button class="modal-close" data-close="modal-track">✕</button>
+            <div id="trackModalContent"></div>
+        </div>
+    </div>
+   
+    <button id="fixed-admin-btn" title="Войти в админ-панель" onclick="document.getElementById('admin-trigger').click()">
+        <span class="fab-icon">🔐</span>
+        <span class="fab-label">АДМИН</span>
+    </button>
+
+ 
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
